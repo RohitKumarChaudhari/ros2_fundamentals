@@ -11,7 +11,7 @@ This package include minimalist ROS2 demo important ROS 2 Concepts and patterns.
 
 ## Prerequistites
 
-- ROS 2 Installed
+- ROS 2 must be Installed
 - Python 3 
 - Created a ROS 2 Workspace ('ros2_ws')
 
